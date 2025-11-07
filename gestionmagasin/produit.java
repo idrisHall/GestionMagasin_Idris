@@ -1,0 +1,60 @@
+package gestionmagasin;
+
+/**
+ *
+ * @author idris
+ */
+
+public class produit {
+    
+    private int id;
+    private String nom;
+    private double prix;
+    private int quantite;
+
+    public produit(int id, String nom, double prix, int quantite) {
+        this.id = id;
+        this.nom = nom;
+        this.prix = prix;
+        this.quantite = quantite;
+    }
+
+    public int getId() {
+        return id;
+    }
+
+    public String getNom() {
+        return nom;
+    }
+
+    public double getPrix() {
+        return prix;
+    }
+
+    public int getQuantite() {
+        return quantite;
+    }
+
+    public void setId(int id) {
+        this.id = id;
+    }
+
+    public void setNom(String nom) {
+        this.nom = nom;
+    }
+
+    public void setPrix(double prix) {
+        this.prix = prix;
+    }
+
+    public void setQuantite(int quantite) {
+        this.quantite = quantite;
+    }
+
+    public void afficherDetails() {
+        System.out.println("Produit ID: " + id);
+        System.out.println("Nom: " + nom);
+        System.out.println("Prix: " + prix );
+        System.out.println("Quantité disponible: " + quantite);
+    }
+}
